@@ -83,3 +83,6 @@ a { color: var(--green); }
 table { width: 100%; border-collapse: collapse; background: var(--card); }
 th, td { padding: .6rem .75rem; text-align: left; border-bottom: 1px solid var(--border); }
 th { background: #eef3ef; }
+
+/* Make sure the hidden attribute always wins over display rules */
+[hidden] { display: none !important; }
