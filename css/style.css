@@ -1,0 +1,88 @@
+/* css/style.css — shared TeemüDash styling */
+:root {
+    --green: #1f7a4d;   /* brand: rescuing surplus food */
+    --green-dark: #155c39;
+    --orange: #e8772e;  /* deals / highlights */
+    --bg: #f6f7f5;
+    --card: #ffffff;
+    --text: #1f2421;
+    --muted: #5f6b64;
+    --border: #dfe3df;
+    --red: #b3261e;
+    --radius: 10px;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+}
+a { color: var(--green); }
+
+/* ---------- Top bar ---------- */
+.topbar {
+    display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;
+    padding: .75rem 1.5rem;
+    background: var(--green); color: #fff;
+}
+.brand { font-size: 1.4rem; font-weight: 800; color: #fff; text-decoration: none; }
+.brand span { color: #ffd7b8; }
+.nav { display: flex; gap: 1rem; flex: 1; }
+.nav a { color: #fff; text-decoration: none; opacity: .9; }
+.nav a:hover { opacity: 1; text-decoration: underline; }
+.who { display: flex; align-items: center; gap: .6rem; }
+
+/* ---------- Layout ---------- */
+.container { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+.card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,.05);
+}
+.narrow { max-width: 420px; margin-left: auto; margin-right: auto; }
+.muted { color: var(--muted); }
+.footer { text-align: center; color: var(--muted); padding: 2rem 0; font-size: .9rem; }
+
+/* ---------- Forms ---------- */
+.form { display: grid; gap: 1rem; }
+.form label { display: grid; gap: .3rem; font-weight: 600; }
+.form input, .form select, .form textarea {
+    font: inherit; padding: .6rem .7rem;
+    border: 1px solid var(--border); border-radius: 8px;
+}
+.form input:focus, .form select:focus, .form textarea:focus {
+    outline: 2px solid var(--green); border-color: var(--green);
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+    display: inline-block; cursor: pointer; border: none;
+    background: var(--green); color: #fff; text-decoration: none;
+    font: inherit; font-weight: 600;
+    padding: .6rem 1.1rem; border-radius: 8px;
+}
+.btn:hover { background: var(--green-dark); }
+.btn-small { padding: .3rem .7rem; font-size: .9rem; }
+.btn-outline { background: transparent; border: 1px solid #fff; }
+.btn-danger { background: var(--red); }
+
+/* ---------- Alerts & badges ---------- */
+.alert { padding: .8rem 1rem; border-radius: 8px; margin-bottom: 1rem; }
+.alert-success { background: #e3f4ea; color: var(--green-dark); }
+.alert-error   { background: #fbe4e2; color: var(--red); }
+.badge {
+    font-size: .75rem; font-weight: 700; padding: .15rem .5rem;
+    border-radius: 999px; background: #fff; color: var(--green);
+}
+.badge-employee { color: var(--orange); }
+.badge-driver   { color: #2a5db0; }
+
+/* ---------- Tables ---------- */
+table { width: 100%; border-collapse: collapse; background: var(--card); }
+th, td { padding: .6rem .75rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: #eef3ef; }
+
+/* Make sure the hidden attribute always wins over display rules */
+[hidden] { display: none !important; }

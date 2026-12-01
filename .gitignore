@@ -1,0 +1,16 @@
+# Credentials and local config - never commit
+*.ini
+.my.cnf
+credentials.txt
+
+# Database dumps (the final dump is submitted separately)
+*.sql.bak
+*_dump*.sql
+backup_*.sql
+
+# Temporary test pages
+_*.php
+
+# OS / editor junk
+.DS_Store
+*.swp
