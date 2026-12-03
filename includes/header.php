@@ -9,7 +9,10 @@ $user = current_user();
 // Nav links per user group (more are added as pages get built)
 $NAV = [
     'customer' => ['customer/index.php' => 'Home'],
-    'employee' => ['employee/index.php' => 'Home'],
+    'employee' => [
+    'employee/index.php' => 'Home',
+    'employee/menu.php' => 'Menu',
+],
     'driver'   => ['driver/index.php'   => 'Home'],
 ];
 ?>
