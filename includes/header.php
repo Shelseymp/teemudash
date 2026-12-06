@@ -14,6 +14,7 @@ $NAV = [
     'employee/menu.php' => 'Menu',
     'employee/surplus.php' => 'Surplus',
     'employee/orders.php' => 'Orders',
+    'reports/sales.php' => 'Sales Report',
 ],
     'driver'   => ['driver/index.php'   => 'Home'],
 ];
