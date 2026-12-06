@@ -69,7 +69,5 @@ require __DIR__ . '/../includes/header.php';
     </div>
     <?php endforeach; ?>
 	
-
-    <pre><?= h(print_r($user, true)) ?></pre>
 </section>
 <?php require __DIR__ . '/../includes/footer.php'; ?>
