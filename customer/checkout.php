@@ -78,7 +78,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 "insert into Orders
                     (TimePlaced, Status, CustomerID, RestaurantID, PaymentID)
                  values (NOW(), ?, ?, ?, ?)",
-                ['Preparing', $customerId, $restaurantId, $paymentId]
+                ['Placed', $customerId, $restaurantId, $paymentId]
             );
 
             $newOrderId = $conn->insert_id;
@@ -213,7 +213,7 @@ require __DIR__ . '/customer-nav.php';
             <strong>#<?= $completedOrderId ?></strong>
         </p>
 
-        <p>Your order is now being prepared.</p>
+        <p>Your order was sent to the restaurant.</p>
 
         <a href="orders.php" class="btn">
             View My Orders
